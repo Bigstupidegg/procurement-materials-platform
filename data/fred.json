@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:39:52Z",
+  "generatedAt": "2026-12-01T18:07:35Z",
   "source": "FRED",
   "isRealData": true,
   "frequency": "monthly",
@@ -13,14 +13,14 @@
     "observationsEndpoint": "https://api.stlouisfed.org/fred/series/observations",
     "apiKeyRequired": true,
     "seriesCount": 7,
-    "latestCommonPeriod": "2026-09",
+    "latestCommonPeriod": "2026-10",
     "latestAvailablePeriod": "2026-10",
     "latestPeriods": {
-      "zinc": "2026-09",
-      "copper": "2026-09",
-      "aluminium": "2026-09",
-      "nickel": "2026-09",
-      "iron_ore": "2026-09",
+      "zinc": "2026-10",
+      "copper": "2026-10",
+      "aluminium": "2026-10",
+      "nickel": "2026-10",
+      "iron_ore": "2026-10",
       "crude_oil": "2026-10",
       "natural_gas": "2026-10"
     }
@@ -35,20 +35,20 @@
       "fredSeriesId": "PZINCUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PZINCUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Global price of Zinc",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "U.S. Dollars per Metric Ton",
       "unitsShort": "U.S. $ per Metric Ton",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-10-22 14:26:35-05",
+      "lastUpdated": "2026-12-01 10:58:38-06",
       "observationStart": "1992-01-01",
-      "observationEnd": "2026-09-01",
+      "observationEnd": "2026-10-01",
       "notes": "Value represents the benchmark prices which are representative of the global market. They are determined by the largest exporter of a given commodity. Prices are period averages in nominal U.S. dollars.\n\nCopyright © 2016, International Monetary Fund. Reprinted with permission. Complete terms of use and contact details are available at http://www.imf.org/external/terms.htm.",
-      "observationCount": 417,
+      "observationCount": 418,
       "firstPeriod": "1992-01",
-      "latestPeriod": "2026-09",
+      "latestPeriod": "2026-10",
       "observations": [
         {
           "period": "1992-01",
@@ -652,7 +652,7 @@
         },
         {
           "period": "2004-07",
-          "value": 988.084090909091
+          "value": 988.0840909091
         },
         {
           "period": "2004-08",
@@ -1716,7 +1716,11 @@
         },
         {
           "period": "2026-09",
-          "value": 4020.549047619048
+          "value": 4015.7636363636
+        },
+        {
+          "period": "2026-10",
+          "value": 3817.5968181818
         }
       ]
     },
@@ -1729,20 +1733,20 @@
       "fredSeriesId": "PCOPPUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PCOPPUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Global price of Copper",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "U.S. Dollars per Metric Ton",
       "unitsShort": "U.S. $ per Metric Ton",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-10-22 14:26:48-05",
+      "lastUpdated": "2026-12-01 10:58:46-06",
       "observationStart": "1992-01-01",
-      "observationEnd": "2026-09-01",
+      "observationEnd": "2026-10-01",
       "notes": "Value represents the benchmark prices which are representative of the global market. They are determined by the largest exporter of a given commodity. Prices are period averages in nominal U.S. dollars.\n\nCopyright © 2016, International Monetary Fund. Reprinted with permission. Complete terms of use and contact details are available at http://www.imf.org/external/terms.htm.",
-      "observationCount": 417,
+      "observationCount": 418,
       "firstPeriod": "1992-01",
-      "latestPeriod": "2026-09",
+      "latestPeriod": "2026-10",
       "observations": [
         {
           "period": "1992-01",
@@ -3342,7 +3346,7 @@
         },
         {
           "period": "2025-04",
-          "value": 9172.69590909091
+          "value": 9172.6959090909
         },
         {
           "period": "2025-05",
@@ -3411,6 +3415,10 @@
         {
           "period": "2026-09",
           "value": 14473.05590909091
+        },
+        {
+          "period": "2026-10",
+          "value": 14507.9736363636
         }
       ]
     },
@@ -3423,20 +3431,20 @@
       "fredSeriesId": "PALUMUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PALUMUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Global price of Aluminum",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "U.S. Dollars per Metric Ton",
       "unitsShort": "U.S. $ per Metric Ton",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-10-22 14:26:54-05",
+      "lastUpdated": "2026-12-01 10:58:36-06",
       "observationStart": "1992-01-01",
-      "observationEnd": "2026-09-01",
+      "observationEnd": "2026-10-01",
       "notes": "Value represents the benchmark prices which are representative of the global market. They are determined by the largest exporter of a given commodity. Prices are period averages in nominal U.S. dollars.\n\nCopyright © 2016, International Monetary Fund. Reprinted with permission. Complete terms of use and contact details are available at http://www.imf.org/external/terms.htm.",
-      "observationCount": 417,
+      "observationCount": 418,
       "firstPeriod": "1992-01",
-      "latestPeriod": "2026-09",
+      "latestPeriod": "2026-10",
       "observations": [
         {
           "period": "1992-01",
@@ -5104,7 +5112,11 @@
         },
         {
           "period": "2026-09",
-          "value": 3283.054285714286
+          "value": 3277.4281818182
+        },
+        {
+          "period": "2026-10",
+          "value": 3060.8809090909
         }
       ]
     },
@@ -5117,20 +5129,20 @@
       "fredSeriesId": "PNICKUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PNICKUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Global price of Nickel",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "U.S. Dollars per Metric Ton",
       "unitsShort": "U.S. $ per Metric Ton",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-10-22 14:26:48-05",
+      "lastUpdated": "2026-12-01 10:58:32-06",
       "observationStart": "1992-01-01",
-      "observationEnd": "2026-09-01",
+      "observationEnd": "2026-10-01",
       "notes": "Value represents the benchmark prices which are representative of the global market. They are determined by the largest exporter of a given commodity. Prices are period averages in nominal U.S. dollars.\n\nCopyright © 2016, International Monetary Fund. Reprinted with permission. Complete terms of use and contact details are available at http://www.imf.org/external/terms.htm.",
-      "observationCount": 417,
+      "observationCount": 418,
       "firstPeriod": "1992-01",
-      "latestPeriod": "2026-09",
+      "latestPeriod": "2026-10",
       "observations": [
         {
           "period": "1992-01",
@@ -5946,7 +5958,7 @@
         },
         {
           "period": "2008-12",
-          "value": 9846.92857142857
+          "value": 9846.9285714286
         },
         {
           "period": "2009-01",
@@ -6798,7 +6810,11 @@
         },
         {
           "period": "2026-09",
-          "value": 16323.8219047619
+          "value": 16297.1913636364
+        },
+        {
+          "period": "2026-10",
+          "value": 15436.3190909091
         }
       ]
     },
@@ -6811,20 +6827,20 @@
       "fredSeriesId": "PIORECRUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PIORECRUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Global price of Iron Ore",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "U.S. Dollars per Metric Ton",
       "unitsShort": "U.S. $ per Metric Ton",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-10-22 14:26:46-05",
+      "lastUpdated": "2026-12-01 10:58:39-06",
       "observationStart": "1992-01-01",
-      "observationEnd": "2026-09-01",
+      "observationEnd": "2026-10-01",
       "notes": "Value represents the benchmark prices which are representative of the global market. They are determined by the largest exporter of a given commodity. Prices are period averages in nominal U.S. dollars.\n\nCopyright © 2016, International Monetary Fund. Reprinted with permission. Complete terms of use and contact details are available at http://www.imf.org/external/terms.htm.",
-      "observationCount": 417,
+      "observationCount": 418,
       "firstPeriod": "1992-01",
-      "latestPeriod": "2026-09",
+      "latestPeriod": "2026-10",
       "observations": [
         {
           "period": "1992-01",
@@ -8493,6 +8509,10 @@
         {
           "period": "2026-09",
           "value": 100.4409090909091
+        },
+        {
+          "period": "2026-10",
+          "value": 94.3136363636
         }
       ]
     },
@@ -8505,7 +8525,7 @@
       "fredSeriesId": "MCOILBRENTEU",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/MCOILBRENTEU",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Crude Oil Prices: Brent - Europe",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -10427,7 +10447,7 @@
       "fredSeriesId": "MHHNGSP",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/MHHNGSP",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-11-30T10:39:52Z",
+      "retrievedAt": "2026-12-01T18:07:35Z",
       "title": "Henry Hub Natural Gas Spot Price",
       "frequency": "Monthly",
       "frequencyShort": "M",
