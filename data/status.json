@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:07:35Z",
+  "generatedAt": "2026-12-02T22:46:44Z",
   "dataMode": "WORLD_BANK_PRIMARY",
   "worldBank": {
     "status": "SUCCESS",
-    "lastAttemptAt": "2026-12-01T17:26:30Z",
-    "lastSuccessAt": "2026-12-01T17:26:30Z",
-    "latestPeriod": "2026-10",
-    "sourceUpdatedOn": "2026-11-03",
-    "sourceSha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
+    "lastAttemptAt": "2026-12-02T22:46:44Z",
+    "lastSuccessAt": "2026-12-02T22:46:44Z",
+    "latestPeriod": "2026-11",
+    "sourceUpdatedOn": "2026-12-02",
+    "sourceSha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
     "sourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   },
   "fred": {

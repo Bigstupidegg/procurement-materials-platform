@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:26:30Z",
+  "generatedAt": "2026-12-02T22:46:44Z",
   "source": "WORLD_BANK_PINK_SHEET",
   "isRealData": true,
   "frequency": "monthly",
@@ -8,9 +8,9 @@
     "name": "World Bank Commodity Price Data (The Pink Sheet)",
     "sheetName": "Monthly Prices",
     "currencyBasis": "nominal US dollars",
-    "workbookUpdatedText": "Updated on November 03, 2026",
-    "workbookUpdatedOn": "2026-11-03",
-    "latestPeriod": "2026-10",
+    "workbookUpdatedText": "Updated on December 02, 2026",
+    "workbookUpdatedOn": "2026-12-02",
+    "latestPeriod": "2026-11",
     "download": {
       "requestedUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "finalUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
@@ -18,9 +18,9 @@
       "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "contentLengthHeader": null,
       "etag": null,
-      "lastModified": "Tue, 03 Nov 2026 19:30:42 GMT",
-      "fileSizeBytes": 587760,
-      "sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2"
+      "lastModified": "Wed, 02 Dec 2026 20:08:47 GMT",
+      "fileSizeBytes": 588632,
+      "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14"
     }
   },
   "series": {
@@ -34,9 +34,9 @@
       "sourceUnit": "($/mt)",
       "isLmeDerived": true,
       "attributionNote": "資料提供：World Bank Pink Sheet；價格基準說明：LME金屬價格之月度彙整資料。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -3245,6 +3245,10 @@
         {
           "period": "2026-10",
           "value": 3818
+        },
+        {
+          "period": "2026-11",
+          "value": 3735
         }
       ]
     },
@@ -3258,9 +3262,9 @@
       "sourceUnit": "($/mt)",
       "isLmeDerived": true,
       "attributionNote": "資料提供：World Bank Pink Sheet；價格基準說明：LME金屬價格之月度彙整資料。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -6469,6 +6473,10 @@
         {
           "period": "2026-10",
           "value": 14508
+        },
+        {
+          "period": "2026-11",
+          "value": 13109
         }
       ]
     },
@@ -6482,9 +6490,9 @@
       "sourceUnit": "($/mt)",
       "isLmeDerived": true,
       "attributionNote": "資料提供：World Bank Pink Sheet；價格基準說明：LME金屬價格之月度彙整資料。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -9693,6 +9701,10 @@
         {
           "period": "2026-10",
           "value": 3061
+        },
+        {
+          "period": "2026-11",
+          "value": 3093
         }
       ]
     },
@@ -9706,9 +9718,9 @@
       "sourceUnit": "($/mt)",
       "isLmeDerived": true,
       "attributionNote": "資料提供：World Bank Pink Sheet；價格基準說明：LME金屬價格之月度彙整資料。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -12917,6 +12929,10 @@
         {
           "period": "2026-10",
           "value": 15436
+        },
+        {
+          "period": "2026-11",
+          "value": 15646
         }
       ]
     },
@@ -12930,9 +12946,9 @@
       "sourceUnit": "($/dmtu)",
       "isLmeDerived": false,
       "attributionNote": "資料提供：World Bank Pink Sheet；品項為Iron ore, cfr spot，原始單位為美元／乾公噸單位(dmtu)。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -16141,6 +16157,10 @@
         {
           "period": "2026-10",
           "value": 90.8
+        },
+        {
+          "period": "2026-11",
+          "value": 90.6
         }
       ]
     },
@@ -16154,9 +16174,9 @@
       "sourceUnit": "($/bbl)",
       "isLmeDerived": false,
       "attributionNote": "資料提供：World Bank Pink Sheet；品項為布蘭特原油(Brent)。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -19365,6 +19385,10 @@
         {
           "period": "2026-10",
           "value": 125
+        },
+        {
+          "period": "2026-11",
+          "value": 95.3
         }
       ]
     },
@@ -19378,9 +19402,9 @@
       "sourceUnit": "($/mmbtu)",
       "isLmeDerived": false,
       "attributionNote": "資料提供：World Bank Pink Sheet；品項為Natural gas, US，原始單位為美元／MMBtu。",
-      "observationCount": 802,
+      "observationCount": 803,
       "firstPeriod": "1960-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1960-01",
@@ -22589,6 +22613,10 @@
         {
           "period": "2026-10",
           "value": 2.96
+        },
+        {
+          "period": "2026-11",
+          "value": 2.94
         }
       ]
     }

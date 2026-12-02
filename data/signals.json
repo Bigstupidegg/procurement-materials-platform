@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:07:40Z",
+  "generatedAt": "2026-12-02T22:46:45Z",
   "isRealData": true,
-  "latestPeriod": "2026-10",
-  "sourceSha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
-  "sourceUpdatedOn": "2026-11-03",
+  "latestPeriod": "2026-11",
+  "sourceSha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "sourceUpdatedOn": "2026-12-02",
   "primarySource": "WORLD_BANK_PINK_SHEET",
   "comparisonSource": "FRED",
   "signalPolicy": {
@@ -29,14 +29,14 @@
   "summary": {
     "materialCount": 7,
     "priorityCounts": {
-      "HIGH": 6,
-      "MEDIUM": 1,
+      "HIGH": 4,
+      "MEDIUM": 3,
       "LOW": 0
     },
     "signalCounts": {
-      "VERIFY_STRONG_INCREASE": 3,
-      "NEGOTIATE_REDUCTION": 3,
-      "VERIFY_INCREASE": 1
+      "CHALLENGE_INCREASE": 1,
+      "NEGOTIATE_REDUCTION": 4,
+      "VERIFY_INCREASE": 2
     }
   },
   "materials": {
@@ -47,42 +47,42 @@
       "currency": "USD",
       "displayUnit": "公噸(MT)",
       "sourceUnit": "($/mt)",
-      "latestPeriod": "2026-10",
-      "latestValue": 3818,
+      "latestPeriod": "2026-11",
+      "latestValue": 3735,
       "changes": {
-        "oneMonthPercent": -5.048495,
-        "threeMonthPercent": 6.085024,
-        "sixMonthPercent": 13.495838,
-        "twelveMonthPercent": 21.129442
+        "oneMonthPercent": -2.173913,
+        "threeMonthPercent": -3.612903,
+        "sixMonthPercent": 7.265939,
+        "twelveMonthPercent": 17.563739
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 3480.166667,
+        "average": 3526.666667,
         "high": 4021,
         "low": 3168,
-        "latestVsAveragePercent": 9.707389,
-        "rangePositionPercent": 76.201641,
+        "latestVsAveragePercent": 5.907372,
+        "rangePositionPercent": 66.471278,
         "positionLabel": "近12月中間區間",
-        "monthlyReturnVolatilityPercent": 3.663078
+        "monthlyReturnVolatilityPercent": 3.796452
       },
       "trend": {
-        "code": "UPTREND_PULLBACK",
-        "label": "漲勢中的短期回檔",
-        "summary": "最近一個月回落，但三個月方向仍為上漲。"
+        "code": "MIXED",
+        "label": "多空訊號交錯",
+        "summary": "不同觀察期間的方向不一致，需避免只引用單一月份。"
       },
       "negotiationSignal": {
-        "triggerWindow": "3M+6M",
-        "code": "VERIFY_STRONG_INCREASE",
-        "label": "上漲壓力需核實",
-        "priority": "HIGH",
-        "marketInterpretation": "短中期市場價格明顯上升，可能形成成本壓力，但不等於供應商可按原料漲幅等比例調價。",
-        "recommendedAction": "要求供應商提供材料占比、實際採購月份、庫存週期及價格公式，計算原料變動對成品價格的合理傳導幅度。",
-        "supplierClaimCheck": "只承認與實際成本結構相符的影響；保留價格回落時對稱調降條款。"
+        "triggerWindow": "3M",
+        "code": "CHALLENGE_INCREASE",
+        "label": "挑戰漲價依據",
+        "priority": "MEDIUM",
+        "marketInterpretation": "市場方向偏弱或最新價格低於近12月平均，全面漲價的市場依據有限。",
+        "recommendedAction": "要求供應商拆分原料、加工、能源、匯率與運費影響，並以可驗證的基準期證明漲價幅度。",
+        "supplierClaimCheck": "不宜接受只寫『原料上漲』的概括理由；應核對實際材料占比及價格傳導時間。"
       },
       "sourceCorroboration": {
         "status": "HIGH_AGREEMENT",
@@ -93,10 +93,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 +6.09%",
-        "6個月變化 +13.50%",
-        "最新價相對近12月平均 +9.71%",
-        "目前位於近12月價格區間的 76.2% 位置"
+        "3個月變化 -3.61%",
+        "6個月變化 +7.27%",
+        "最新價相對近12月平均 +5.91%",
+        "目前位於近12月價格區間的 66.5% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
@@ -110,42 +110,42 @@
       "currency": "USD",
       "displayUnit": "公噸(MT)",
       "sourceUnit": "($/mt)",
-      "latestPeriod": "2026-10",
-      "latestValue": 14508,
+      "latestPeriod": "2026-11",
+      "latestValue": 13109,
       "changes": {
-        "oneMonthPercent": 0.234904,
-        "threeMonthPercent": 7.125452,
-        "sixMonthPercent": 12.022238,
-        "twelveMonthPercent": 35.083799
+        "oneMonthPercent": -9.642956,
+        "threeMonthPercent": -8.495044,
+        "sixMonthPercent": -3.204608,
+        "twelveMonthPercent": 21.244913
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 13165.5,
+        "average": 13356.916667,
         "high": 14508,
-        "low": 10812,
-        "latestVsAveragePercent": 10.197106,
-        "rangePositionPercent": 100,
-        "positionLabel": "近12月高檔",
-        "monthlyReturnVolatilityPercent": 4.061955
+        "low": 11785,
+        "latestVsAveragePercent": -1.856092,
+        "rangePositionPercent": 48.622842,
+        "positionLabel": "近12月中間區間",
+        "monthlyReturnVolatilityPercent": 4.916248
       },
       "trend": {
-        "code": "BROAD_UPTREND",
-        "label": "短中期同步上漲",
-        "summary": "一個月、三個月與六個月變化率皆為正值。"
+        "code": "BROAD_DOWNTREND",
+        "label": "短中期同步下跌",
+        "summary": "一個月、三個月與六個月變化率皆為負值。"
       },
       "negotiationSignal": {
-        "triggerWindow": "3M+6M",
-        "code": "VERIFY_STRONG_INCREASE",
-        "label": "上漲壓力需核實",
+        "triggerWindow": "3M",
+        "code": "NEGOTIATE_REDUCTION",
+        "label": "降價議價機會",
         "priority": "HIGH",
-        "marketInterpretation": "短中期市場價格明顯上升，可能形成成本壓力，但不等於供應商可按原料漲幅等比例調價。",
-        "recommendedAction": "要求供應商提供材料占比、實際採購月份、庫存週期及價格公式，計算原料變動對成品價格的合理傳導幅度。",
-        "supplierClaimCheck": "只承認與實際成本結構相符的影響；保留價格回落時對稱調降條款。"
+        "marketInterpretation": "短中期市場價格明顯回落，供應商若仍沿用高價基期，應要求重新檢討。",
+        "recommendedAction": "要求供應商以相同材料、相同單位及相同基準月份重算，提出降價、折讓或價格回饋方案。",
+        "supplierClaimCheck": "若供應商提出漲價，應優先要求說明採購落後期、舊庫存消化及材料占比，不能只引用單月高點。"
       },
       "sourceCorroboration": {
         "status": "HIGH_AGREEMENT",
@@ -156,10 +156,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 +7.13%",
-        "6個月變化 +12.02%",
-        "最新價相對近12月平均 +10.20%",
-        "目前位於近12月價格區間的 100.0% 位置"
+        "3個月變化 -8.50%",
+        "6個月變化 -3.20%",
+        "最新價相對近12月平均 -1.86%",
+        "目前位於近12月價格區間的 48.6% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
@@ -173,33 +173,33 @@
       "currency": "USD",
       "displayUnit": "公噸(MT)",
       "sourceUnit": "($/mt)",
-      "latestPeriod": "2026-10",
-      "latestValue": 3061,
+      "latestPeriod": "2026-11",
+      "latestValue": 3093,
       "changes": {
-        "oneMonthPercent": -6.762108,
-        "threeMonthPercent": -3.163556,
-        "sixMonthPercent": -14.972222,
-        "twelveMonthPercent": 9.595417
+        "oneMonthPercent": 1.04541,
+        "threeMonthPercent": -4.860043,
+        "sixMonthPercent": -15.630115,
+        "twelveMonthPercent": 9.719759
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 3228,
+        "average": 3250.833333,
         "high": 3666,
-        "low": 2819,
-        "latestVsAveragePercent": -5.173482,
-        "rangePositionPercent": 28.571429,
+        "low": 2876,
+        "latestVsAveragePercent": -4.855165,
+        "rangePositionPercent": 27.468354,
         "positionLabel": "近12月中間區間",
-        "monthlyReturnVolatilityPercent": 5.986763
+        "monthlyReturnVolatilityPercent": 5.977139
       },
       "trend": {
-        "code": "BROAD_DOWNTREND",
-        "label": "短中期同步下跌",
-        "summary": "一個月、三個月與六個月變化率皆為負值。"
+        "code": "MIXED",
+        "label": "多空訊號交錯",
+        "summary": "不同觀察期間的方向不一致，需避免只引用單一月份。"
       },
       "negotiationSignal": {
         "triggerWindow": "3M+6M",
@@ -219,10 +219,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 -3.16%",
-        "6個月變化 -14.97%",
-        "最新價相對近12月平均 -5.17%",
-        "目前位於近12月價格區間的 28.6% 位置"
+        "3個月變化 -4.86%",
+        "6個月變化 -15.63%",
+        "最新價相對近12月平均 -4.86%",
+        "目前位於近12月價格區間的 27.5% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
@@ -236,33 +236,33 @@
       "currency": "USD",
       "displayUnit": "公噸(MT)",
       "sourceUnit": "($/mt)",
-      "latestPeriod": "2026-10",
-      "latestValue": 15436,
+      "latestPeriod": "2026-11",
+      "latestValue": 15646,
       "changes": {
-        "oneMonthPercent": -5.439843,
-        "threeMonthPercent": -7.296859,
-        "sixMonthPercent": -14.063022,
-        "twelveMonthPercent": 2.279353
+        "oneMonthPercent": 1.360456,
+        "threeMonthPercent": -6.596621,
+        "sixMonthPercent": -16.803148,
+        "twelveMonthPercent": 6.645764
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 16757.583333,
+        "average": 16838.833333,
         "high": 18806,
-        "low": 14671,
-        "latestVsAveragePercent": -7.886479,
-        "rangePositionPercent": 18.500605,
+        "low": 14884,
+        "latestVsAveragePercent": -7.083824,
+        "rangePositionPercent": 19.428863,
         "positionLabel": "近12月低檔",
-        "monthlyReturnVolatilityPercent": 7.005846
+        "monthlyReturnVolatilityPercent": 7.004994
       },
       "trend": {
-        "code": "BROAD_DOWNTREND",
-        "label": "短中期同步下跌",
-        "summary": "一個月、三個月與六個月變化率皆為負值。"
+        "code": "MIXED",
+        "label": "多空訊號交錯",
+        "summary": "不同觀察期間的方向不一致，需避免只引用單一月份。"
       },
       "negotiationSignal": {
         "triggerWindow": "3M+6M",
@@ -282,10 +282,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 -7.30%",
-        "6個月變化 -14.06%",
-        "最新價相對近12月平均 -7.89%",
-        "目前位於近12月價格區間的 18.5% 位置"
+        "3個月變化 -6.60%",
+        "6個月變化 -16.80%",
+        "最新價相對近12月平均 -7.08%",
+        "目前位於近12月價格區間的 19.4% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
@@ -299,28 +299,28 @@
       "currency": "USD",
       "displayUnit": "乾公噸單位(dmtu)",
       "sourceUnit": "($/dmtu)",
-      "latestPeriod": "2026-10",
-      "latestValue": 90.8,
+      "latestPeriod": "2026-11",
+      "latestValue": 90.6,
       "changes": {
-        "oneMonthPercent": -7.062436,
-        "threeMonthPercent": -7.535642,
-        "sixMonthPercent": -14.420358,
-        "twelveMonthPercent": -12.270531
+        "oneMonthPercent": -0.220264,
+        "threeMonthPercent": -5.919003,
+        "sixMonthPercent": -16.574586,
+        "twelveMonthPercent": -11.609756
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 101.2,
+        "average": 100.208333,
         "high": 108.6,
-        "low": 90.8,
-        "latestVsAveragePercent": -10.27668,
+        "low": 90.6,
+        "latestVsAveragePercent": -9.588358,
         "rangePositionPercent": 0,
         "positionLabel": "近12月低檔",
-        "monthlyReturnVolatilityPercent": 4.147756
+        "monthlyReturnVolatilityPercent": 4.045765
       },
       "trend": {
         "code": "BROAD_DOWNTREND",
@@ -345,9 +345,9 @@
         "note": "World Bank與FRED的鐵礦砂單位標示不同（dmtu與metric ton），未經正式換算規則確認前不計算差異。"
       },
       "evidence": [
-        "3個月變化 -7.54%",
-        "6個月變化 -14.42%",
-        "最新價相對近12月平均 -10.28%",
+        "3個月變化 -5.92%",
+        "6個月變化 -16.57%",
+        "最新價相對近12月平均 -9.59%",
         "目前位於近12月價格區間的 0.0% 位置"
       ],
       "limitations": [
@@ -362,42 +362,42 @@
       "currency": "USD",
       "displayUnit": "桶(bbl)",
       "sourceUnit": "($/bbl)",
-      "latestPeriod": "2026-10",
-      "latestValue": 125,
+      "latestPeriod": "2026-11",
+      "latestValue": 95.3,
       "changes": {
-        "oneMonthPercent": 7.020548,
-        "threeMonthPercent": 49.880096,
-        "sixMonthPercent": 3.820598,
-        "twelveMonthPercent": 93.199382
+        "oneMonthPercent": -23.76,
+        "threeMonthPercent": 4.840484,
+        "sixMonthPercent": -11.348837,
+        "twelveMonthPercent": 49.842767
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 91.441667,
+        "average": 94.083333,
         "high": 125,
         "low": 62.7,
-        "latestVsAveragePercent": 36.699171,
-        "rangePositionPercent": 100,
-        "positionLabel": "近12月高檔",
-        "monthlyReturnVolatilityPercent": 17.281272
+        "latestVsAveragePercent": 1.29318,
+        "rangePositionPercent": 52.327448,
+        "positionLabel": "近12月中間區間",
+        "monthlyReturnVolatilityPercent": 19.412123
       },
       "trend": {
-        "code": "BROAD_UPTREND",
-        "label": "短中期同步上漲",
-        "summary": "一個月、三個月與六個月變化率皆為正值。"
+        "code": "UPTREND_PULLBACK",
+        "label": "漲勢中的短期回檔",
+        "summary": "最近一個月回落，但三個月方向仍為上漲。"
       },
       "negotiationSignal": {
         "triggerWindow": "3M",
-        "code": "VERIFY_STRONG_INCREASE",
-        "label": "上漲壓力需核實",
-        "priority": "HIGH",
-        "marketInterpretation": "短中期市場價格明顯上升，可能形成成本壓力，但不等於供應商可按原料漲幅等比例調價。",
-        "recommendedAction": "要求供應商提供材料占比、實際採購月份、庫存週期及價格公式，計算原料變動對成品價格的合理傳導幅度。",
-        "supplierClaimCheck": "只承認與實際成本結構相符的影響；保留價格回落時對稱調降條款。"
+        "code": "VERIFY_INCREASE",
+        "label": "核實成本傳導",
+        "priority": "MEDIUM",
+        "marketInterpretation": "市場出現上行壓力，但仍須確認供應商是否已在既有價格中吸收或提前採購。",
+        "recommendedAction": "先核對成本結構與採購落後期，再討論暫時性附加費、分段調整或價格重議機制。",
+        "supplierClaimCheck": "避免直接套用市場漲幅；合理成品漲幅應為材料占比乘以可歸屬的材料變化率。"
       },
       "sourceCorroboration": {
         "status": "HIGH_AGREEMENT",
@@ -408,10 +408,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 +49.88%",
-        "6個月變化 +3.82%",
-        "最新價相對近12月平均 +36.70%",
-        "目前位於近12月價格區間的 100.0% 位置"
+        "3個月變化 +4.84%",
+        "6個月變化 -11.35%",
+        "最新價相對近12月平均 +1.29%",
+        "目前位於近12月價格區間的 52.3% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
@@ -425,36 +425,36 @@
       "currency": "USD",
       "displayUnit": "MMBtu",
       "sourceUnit": "($/mmbtu)",
-      "latestPeriod": "2026-10",
-      "latestValue": 2.96,
+      "latestPeriod": "2026-11",
+      "latestValue": 2.94,
       "changes": {
-        "oneMonthPercent": 0.338983,
-        "threeMonthPercent": 2.422145,
-        "sixMonthPercent": 6.859206,
-        "twelveMonthPercent": -7.5
+        "oneMonthPercent": -0.675676,
+        "threeMonthPercent": 6.137184,
+        "sixMonthPercent": 0.341297,
+        "twelveMonthPercent": -22.427441
       },
       "changeBasePeriods": {
-        "oneMonthPercent": "2026-09",
-        "threeMonthPercent": "2026-07",
-        "sixMonthPercent": "2026-04",
-        "twelveMonthPercent": "2025-10"
+        "oneMonthPercent": "2026-10",
+        "threeMonthPercent": "2026-08",
+        "sixMonthPercent": "2026-05",
+        "twelveMonthPercent": "2025-11"
       },
       "twelveMonthStatistics": {
-        "average": 3.559167,
+        "average": 3.488333,
         "high": 7.58,
         "low": 2.77,
-        "latestVsAveragePercent": -16.834465,
-        "rangePositionPercent": 3.950104,
+        "latestVsAveragePercent": -15.719064,
+        "rangePositionPercent": 3.534304,
         "positionLabel": "近12月低檔",
-        "monthlyReturnVolatilityPercent": 29.431653
+        "monthlyReturnVolatilityPercent": 29.257264
       },
       "trend": {
-        "code": "BROAD_UPTREND",
-        "label": "短中期同步上漲",
-        "summary": "一個月、三個月與六個月變化率皆為正值。"
+        "code": "MIXED",
+        "label": "多空訊號交錯",
+        "summary": "不同觀察期間的方向不一致，需避免只引用單一月份。"
       },
       "negotiationSignal": {
-        "triggerWindow": "6M",
+        "triggerWindow": "3M",
         "code": "VERIFY_INCREASE",
         "label": "核實成本傳導",
         "priority": "MEDIUM",
@@ -471,10 +471,10 @@
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
-        "3個月變化 +2.42%",
-        "6個月變化 +6.86%",
-        "最新價相對近12月平均 -16.83%",
-        "目前位於近12月價格區間的 4.0% 位置"
+        "3個月變化 +6.14%",
+        "6個月變化 +0.34%",
+        "最新價相對近12月平均 -15.72%",
+        "目前位於近12月價格區間的 3.5% 位置"
       ],
       "limitations": [
         "訊號只反映World Bank原材料月度價格方向，不等於供應商成品成本變動。",
