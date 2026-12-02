@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T18:07:35Z",
+  "generatedAt": "2026-12-02T23:23:28Z",
   "source": "FRED",
   "isRealData": true,
   "frequency": "monthly",
@@ -14,15 +14,15 @@
     "apiKeyRequired": true,
     "seriesCount": 7,
     "latestCommonPeriod": "2026-10",
-    "latestAvailablePeriod": "2026-10",
+    "latestAvailablePeriod": "2026-11",
     "latestPeriods": {
       "zinc": "2026-10",
       "copper": "2026-10",
       "aluminium": "2026-10",
       "nickel": "2026-10",
       "iron_ore": "2026-10",
-      "crude_oil": "2026-10",
-      "natural_gas": "2026-10"
+      "crude_oil": "2026-11",
+      "natural_gas": "2026-11"
     }
   },
   "series": {
@@ -35,7 +35,7 @@
       "fredSeriesId": "PZINCUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PZINCUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Global price of Zinc",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -1733,7 +1733,7 @@
       "fredSeriesId": "PCOPPUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PCOPPUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Global price of Copper",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -3431,7 +3431,7 @@
       "fredSeriesId": "PALUMUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PALUMUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Global price of Aluminum",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -5129,7 +5129,7 @@
       "fredSeriesId": "PNICKUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PNICKUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Global price of Nickel",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -6827,7 +6827,7 @@
       "fredSeriesId": "PIORECRUSDM",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/PIORECRUSDM",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Global price of Iron Ore",
       "frequency": "Monthly",
       "frequencyShort": "M",
@@ -8525,20 +8525,20 @@
       "fredSeriesId": "MCOILBRENTEU",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/MCOILBRENTEU",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Crude Oil Prices: Brent - Europe",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "Dollars per Barrel",
       "unitsShort": "$ per Barrel",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-11-04 12:18:33-06",
+      "lastUpdated": "2026-12-02 12:17:33-06",
       "observationStart": "1987-05-01",
-      "observationEnd": "2026-10-01",
+      "observationEnd": "2026-11-01",
       "notes": "Definitions, Sources and Explanatory Notes:\nhttp://www.eia.doe.gov/dnav/pet/TblDefs/pet_pri_spt_tbldef2.asp",
-      "observationCount": 474,
+      "observationCount": 475,
       "firstPeriod": "1987-05",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1987-05",
@@ -10435,6 +10435,10 @@
         {
           "period": "2026-10",
           "value": 123.93
+        },
+        {
+          "period": "2026-11",
+          "value": 95.66
         }
       ]
     },
@@ -10447,20 +10451,20 @@
       "fredSeriesId": "MHHNGSP",
       "fredSeriesUrl": "https://fred.stlouisfed.org/series/MHHNGSP",
       "retrievedVia": "FRED_API_JSON",
-      "retrievedAt": "2026-12-01T18:07:35Z",
+      "retrievedAt": "2026-12-02T23:23:28Z",
       "title": "Henry Hub Natural Gas Spot Price",
       "frequency": "Monthly",
       "frequencyShort": "M",
       "units": "Dollars per Million BTU",
       "unitsShort": "$ Per Mil. BTU",
       "seasonalAdjustment": "Not Seasonally Adjusted",
-      "lastUpdated": "2026-11-04 12:32:13-06",
+      "lastUpdated": "2026-12-02 12:32:28-06",
       "observationStart": "1997-01-01",
-      "observationEnd": "2026-10-01",
+      "observationEnd": "2026-11-01",
       "notes": "More information about this series can be found at http://www.eia.gov/dnav/ng/TblDefs/ng_pri_fut_tbldef2.asp",
-      "observationCount": 358,
+      "observationCount": 359,
       "firstPeriod": "1997-01",
-      "latestPeriod": "2026-10",
+      "latestPeriod": "2026-11",
       "observations": [
         {
           "period": "1997-01",
@@ -11893,6 +11897,10 @@
         {
           "period": "2026-10",
           "value": 2.99
+        },
+        {
+          "period": "2026-11",
+          "value": 3.03
         }
       ]
     }

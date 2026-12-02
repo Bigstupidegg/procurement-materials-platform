@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:46:45Z",
+  "generatedAt": "2026-12-02T23:23:34Z",
   "isRealData": true,
   "latestPeriod": "2026-11",
   "sourceSha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
@@ -403,8 +403,8 @@
         "status": "HIGH_AGREEMENT",
         "label": "兩來源高度一致",
         "confidence": "HIGH",
-        "latestDifferencePercentVsWorldBank": -0.856,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.698163,
+        "latestDifferencePercentVsWorldBank": 0.377754,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.703437,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
@@ -463,11 +463,11 @@
         "supplierClaimCheck": "避免直接套用市場漲幅；合理成品漲幅應為材料占比乘以可歸屬的材料變化率。"
       },
       "sourceCorroboration": {
-        "status": "MEDIUM_AGREEMENT",
-        "label": "兩來源大致一致",
-        "confidence": "MEDIUM",
-        "latestDifferencePercentVsWorldBank": 1.013514,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.394057,
+        "status": "REVIEW_REQUIRED",
+        "label": "兩來源差異需複核",
+        "confidence": "LOW",
+        "latestDifferencePercentVsWorldBank": 3.061224,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.649159,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [

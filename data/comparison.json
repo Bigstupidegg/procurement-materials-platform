@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:46:45Z",
+  "generatedAt": "2026-12-02T23:23:33Z",
   "isRealData": true,
   "primarySource": "WORLD_BANK_PINK_SHEET",
   "comparisonSource": "FRED",
@@ -11862,19 +11862,19 @@
       },
       "fred": {
         "seriesId": "MCOILBRENTEU",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "桶(bbl)",
         "sourceUnits": "Dollars per Barrel"
       },
-      "overlapCount": 474,
+      "overlapCount": 475,
       "firstOverlapPeriod": "1987-05",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 125,
-      "latestFredValue": 123.93,
-      "latestDifferencePercentVsWorldBank": -0.856,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.698163,
+      "latestWorldBankValue": 95.3,
+      "latestFredValue": 95.66,
+      "latestDifferencePercentVsWorldBank": 0.377754,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.703437,
       "recent12MonthMaxAbsoluteDifferencePercent": 2.583056,
       "observations": [
         {
@@ -15194,6 +15194,13 @@
           "fredValue": 123.93,
           "differenceFredMinusWorldBank": -1.07,
           "differencePercentVsWorldBank": -0.856
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 95.3,
+          "fredValue": 95.66,
+          "differenceFredMinusWorldBank": 0.36,
+          "differencePercentVsWorldBank": 0.377754
         }
       ]
     },
@@ -15208,20 +15215,20 @@
       },
       "fred": {
         "seriesId": "MHHNGSP",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "MMBtu",
         "sourceUnits": "Dollars per Million BTU"
       },
-      "overlapCount": 358,
+      "overlapCount": 359,
       "firstOverlapPeriod": "1997-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 2.96,
-      "latestFredValue": 2.99,
-      "latestDifferencePercentVsWorldBank": 1.013514,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.394057,
-      "recent12MonthMaxAbsoluteDifferencePercent": 1.846966,
+      "latestWorldBankValue": 2.94,
+      "latestFredValue": 3.03,
+      "latestDifferencePercentVsWorldBank": 3.061224,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.649159,
+      "recent12MonthMaxAbsoluteDifferencePercent": 3.061224,
       "observations": [
         {
           "period": "1997-01",
@@ -17728,6 +17735,13 @@
           "fredValue": 2.99,
           "differenceFredMinusWorldBank": 0.03,
           "differencePercentVsWorldBank": 1.013514
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 2.94,
+          "fredValue": 3.03,
+          "differenceFredMinusWorldBank": 0.09,
+          "differencePercentVsWorldBank": 3.061224
         }
       ]
     }
