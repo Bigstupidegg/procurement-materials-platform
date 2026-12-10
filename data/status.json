@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T13:42:33Z",
+  "generatedAt": "2026-12-10T15:25:24Z",
   "dataMode": "WORLD_BANK_PRIMARY",
   "worldBank": {
     "status": "SUCCESS",
-    "lastAttemptAt": "2026-12-09T12:51:31Z",
-    "lastSuccessAt": "2026-12-09T12:51:31Z",
+    "lastAttemptAt": "2026-12-10T15:25:24Z",
+    "lastSuccessAt": "2026-12-10T15:25:24Z",
     "latestPeriod": "2026-11",
     "sourceUpdatedOn": "2026-12-02",
     "sourceSha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
