@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:40:32Z",
+  "generatedAt": "2026-12-18T07:17:54Z",
   "isRealData": true,
   "primarySource": "WORLD_BANK_PINK_SHEET",
   "comparisonSource": "FRED",
@@ -22,19 +22,19 @@
       },
       "fred": {
         "seriesId": "PZINCUSDM",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 418,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 3818,
-      "latestFredValue": 3817.596818,
-      "latestDifferencePercentVsWorldBank": -0.01056,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.111985,
+      "latestWorldBankValue": 3735,
+      "latestFredValue": 3734.855238,
+      "latestDifferencePercentVsWorldBank": -0.003876,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.111898,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.27897,
       "observations": [
         {
@@ -2962,6 +2962,13 @@
           "fredValue": 3817.596818,
           "differenceFredMinusWorldBank": -0.403182,
           "differencePercentVsWorldBank": -0.01056
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 3735,
+          "fredValue": 3734.855238,
+          "differenceFredMinusWorldBank": -0.144762,
+          "differencePercentVsWorldBank": -0.003876
         }
       ]
     },
@@ -2976,19 +2983,19 @@
       },
       "fred": {
         "seriesId": "PCOPPUSDM",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 418,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 14508,
-      "latestFredValue": 14507.973636,
-      "latestDifferencePercentVsWorldBank": -0.000182,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.08246,
+      "latestWorldBankValue": 13109,
+      "latestFredValue": 13108.558095,
+      "latestDifferencePercentVsWorldBank": -0.003371,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.08272,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.465696,
       "observations": [
         {
@@ -5916,6 +5923,13 @@
           "fredValue": 14507.973636,
           "differenceFredMinusWorldBank": -0.026364,
           "differencePercentVsWorldBank": -0.000182
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 13109,
+          "fredValue": 13108.558095,
+          "differenceFredMinusWorldBank": -0.441905,
+          "differencePercentVsWorldBank": -0.003371
         }
       ]
     },
@@ -5930,19 +5944,19 @@
       },
       "fred": {
         "seriesId": "PALUMUSDM",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 418,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 3061,
-      "latestFredValue": 3060.880909,
-      "latestDifferencePercentVsWorldBank": -0.003891,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.077364,
+      "latestWorldBankValue": 3093,
+      "latestFredValue": 3091.64381,
+      "latestDifferencePercentVsWorldBank": -0.043847,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.080836,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.255165,
       "observations": [
         {
@@ -8870,6 +8884,13 @@
           "fredValue": 3060.880909,
           "differenceFredMinusWorldBank": -0.119091,
           "differencePercentVsWorldBank": -0.003891
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 3093,
+          "fredValue": 3091.64381,
+          "differenceFredMinusWorldBank": -1.35619,
+          "differencePercentVsWorldBank": -0.043847
         }
       ]
     },
@@ -8884,19 +8905,19 @@
       },
       "fred": {
         "seriesId": "PNICKUSDM",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 418,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 15436,
-      "latestFredValue": 15436.319091,
-      "latestDifferencePercentVsWorldBank": 0.002067,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.106009,
+      "latestWorldBankValue": 15646,
+      "latestFredValue": 15645.922857,
+      "latestDifferencePercentVsWorldBank": -0.000493,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.105918,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.540495,
       "observations": [
         {
@@ -11824,6 +11845,13 @@
           "fredValue": 15436.319091,
           "differenceFredMinusWorldBank": 0.319091,
           "differencePercentVsWorldBank": 0.002067
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 15646,
+          "fredValue": 15645.922857,
+          "differenceFredMinusWorldBank": -0.077143,
+          "differencePercentVsWorldBank": -0.000493
         }
       ]
     },
@@ -11838,17 +11866,17 @@
       },
       "fred": {
         "seriesId": "PIORECRUSDM",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "乾公噸單位(dmtu)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 418,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": false,
       "comparisonReason": "World Bank與FRED的鐵礦砂單位標示不同（dmtu與metric ton），未經正式換算規則確認前不計算差異。",
-      "latestWorldBankValue": 90.8,
-      "latestFredValue": 94.313636,
+      "latestWorldBankValue": 90.6,
+      "latestFredValue": 93.42381,
       "observations": []
     },
     "crude_oil": {

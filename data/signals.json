@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:40:33Z",
+  "generatedAt": "2026-12-18T07:17:54Z",
   "isRealData": true,
   "latestPeriod": "2026-11",
   "sourceSha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
@@ -88,8 +88,8 @@
         "status": "HIGH_AGREEMENT",
         "label": "兩來源高度一致",
         "confidence": "HIGH",
-        "latestDifferencePercentVsWorldBank": -0.01056,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.111985,
+        "latestDifferencePercentVsWorldBank": -0.003876,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.111898,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
@@ -151,8 +151,8 @@
         "status": "HIGH_AGREEMENT",
         "label": "兩來源高度一致",
         "confidence": "HIGH",
-        "latestDifferencePercentVsWorldBank": -0.000182,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.08246,
+        "latestDifferencePercentVsWorldBank": -0.003371,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.08272,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
@@ -214,8 +214,8 @@
         "status": "HIGH_AGREEMENT",
         "label": "兩來源高度一致",
         "confidence": "HIGH",
-        "latestDifferencePercentVsWorldBank": -0.003891,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.077364,
+        "latestDifferencePercentVsWorldBank": -0.043847,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.080836,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
@@ -277,8 +277,8 @@
         "status": "HIGH_AGREEMENT",
         "label": "兩來源高度一致",
         "confidence": "HIGH",
-        "latestDifferencePercentVsWorldBank": 0.002067,
-        "recent12MonthMeanAbsoluteDifferencePercent": 0.106009,
+        "latestDifferencePercentVsWorldBank": -0.000493,
+        "recent12MonthMeanAbsoluteDifferencePercent": 0.105918,
         "note": "FRED僅作交叉核對，不會改寫World Bank趨勢訊號。"
       },
       "evidence": [
