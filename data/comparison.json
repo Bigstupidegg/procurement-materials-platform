@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T08:50:15Z",
+  "generatedAt": "2026-12-28T08:52:48Z",
   "isRealData": true,
   "primarySource": "WORLD_BANK_PINK_SHEET",
   "comparisonSource": "FRED",
@@ -16,25 +16,25 @@
       "nameZh": "鋅",
       "nameEn": "Zinc",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnit": "($/mt)"
       },
       "fred": {
         "seriesId": "PZINCUSDM",
-        "latestPeriod": "2026-09",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 417,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-09",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 4021,
-      "latestFredValue": 4020.549048,
-      "latestDifferencePercentVsWorldBank": -0.011215,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.10119,
+      "latestWorldBankValue": 3735,
+      "latestFredValue": 3734.855238,
+      "latestDifferencePercentVsWorldBank": -0.003876,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.111898,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.27897,
       "observations": [
         {
@@ -2952,9 +2952,23 @@
         {
           "period": "2026-09",
           "worldBankValue": 4021,
-          "fredValue": 4020.549048,
-          "differenceFredMinusWorldBank": -0.450952,
-          "differencePercentVsWorldBank": -0.011215
+          "fredValue": 4015.763636,
+          "differenceFredMinusWorldBank": -5.236364,
+          "differencePercentVsWorldBank": -0.130225
+        },
+        {
+          "period": "2026-10",
+          "worldBankValue": 3818,
+          "fredValue": 3817.596818,
+          "differenceFredMinusWorldBank": -0.403182,
+          "differencePercentVsWorldBank": -0.01056
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 3735,
+          "fredValue": 3734.855238,
+          "differenceFredMinusWorldBank": -0.144762,
+          "differencePercentVsWorldBank": -0.003876
         }
       ]
     },
@@ -2963,25 +2977,25 @@
       "nameZh": "銅",
       "nameEn": "Copper",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnit": "($/mt)"
       },
       "fred": {
         "seriesId": "PCOPPUSDM",
-        "latestPeriod": "2026-09",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 417,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-09",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 14474,
-      "latestFredValue": 14473.055909,
-      "latestDifferencePercentVsWorldBank": -0.006523,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.082508,
+      "latestWorldBankValue": 13109,
+      "latestFredValue": 13108.558095,
+      "latestDifferencePercentVsWorldBank": -0.003371,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.08272,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.465696,
       "observations": [
         {
@@ -5902,6 +5916,20 @@
           "fredValue": 14473.055909,
           "differenceFredMinusWorldBank": -0.944091,
           "differencePercentVsWorldBank": -0.006523
+        },
+        {
+          "period": "2026-10",
+          "worldBankValue": 14508,
+          "fredValue": 14507.973636,
+          "differenceFredMinusWorldBank": -0.026364,
+          "differencePercentVsWorldBank": -0.000182
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 13109,
+          "fredValue": 13108.558095,
+          "differenceFredMinusWorldBank": -0.441905,
+          "differencePercentVsWorldBank": -0.003371
         }
       ]
     },
@@ -5910,25 +5938,25 @@
       "nameZh": "鋁",
       "nameEn": "Aluminium",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnit": "($/mt)"
       },
       "fred": {
         "seriesId": "PALUMUSDM",
-        "latestPeriod": "2026-09",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 417,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-09",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 3283,
-      "latestFredValue": 3283.054286,
-      "latestDifferencePercentVsWorldBank": 0.001654,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.063294,
+      "latestWorldBankValue": 3093,
+      "latestFredValue": 3091.64381,
+      "latestDifferencePercentVsWorldBank": -0.043847,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.080836,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.255165,
       "observations": [
         {
@@ -8846,9 +8874,23 @@
         {
           "period": "2026-09",
           "worldBankValue": 3283,
-          "fredValue": 3283.054286,
-          "differenceFredMinusWorldBank": 0.054286,
-          "differencePercentVsWorldBank": 0.001654
+          "fredValue": 3277.428182,
+          "differenceFredMinusWorldBank": -5.571818,
+          "differencePercentVsWorldBank": -0.169717
+        },
+        {
+          "period": "2026-10",
+          "worldBankValue": 3061,
+          "fredValue": 3060.880909,
+          "differenceFredMinusWorldBank": -0.119091,
+          "differencePercentVsWorldBank": -0.003891
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 3093,
+          "fredValue": 3091.64381,
+          "differenceFredMinusWorldBank": -1.35619,
+          "differencePercentVsWorldBank": -0.043847
         }
       ]
     },
@@ -8857,25 +8899,25 @@
       "nameZh": "鎳",
       "nameEn": "Nickel",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnit": "($/mt)"
       },
       "fred": {
         "seriesId": "PNICKUSDM",
-        "latestPeriod": "2026-09",
+        "latestPeriod": "2026-11",
         "displayUnit": "公噸(MT)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 417,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-09",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 16324,
-      "latestFredValue": 16323.821905,
-      "latestDifferencePercentVsWorldBank": -0.001091,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.092305,
+      "latestWorldBankValue": 15646,
+      "latestFredValue": 15645.922857,
+      "latestDifferencePercentVsWorldBank": -0.000493,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.105918,
       "recent12MonthMaxAbsoluteDifferencePercent": 0.540495,
       "observations": [
         {
@@ -11793,9 +11835,23 @@
         {
           "period": "2026-09",
           "worldBankValue": 16324,
-          "fredValue": 16323.821905,
-          "differenceFredMinusWorldBank": -0.178095,
-          "differencePercentVsWorldBank": -0.001091
+          "fredValue": 16297.191364,
+          "differenceFredMinusWorldBank": -26.808636,
+          "differencePercentVsWorldBank": -0.164228
+        },
+        {
+          "period": "2026-10",
+          "worldBankValue": 15436,
+          "fredValue": 15436.319091,
+          "differenceFredMinusWorldBank": 0.319091,
+          "differencePercentVsWorldBank": 0.002067
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 15646,
+          "fredValue": 15645.922857,
+          "differenceFredMinusWorldBank": -0.077143,
+          "differencePercentVsWorldBank": -0.000493
         }
       ]
     },
@@ -11804,23 +11860,23 @@
       "nameZh": "鐵礦砂",
       "nameEn": "Iron Ore, CFR Spot",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "乾公噸單位(dmtu)",
         "sourceUnit": "($/dmtu)"
       },
       "fred": {
         "seriesId": "PIORECRUSDM",
-        "latestPeriod": "2026-09",
+        "latestPeriod": "2026-11",
         "displayUnit": "乾公噸單位(dmtu)",
         "sourceUnits": "U.S. Dollars per Metric Ton"
       },
-      "overlapCount": 417,
+      "overlapCount": 419,
       "firstOverlapPeriod": "1992-01",
-      "latestOverlapPeriod": "2026-09",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": false,
       "comparisonReason": "World Bank與FRED的鐵礦砂單位標示不同（dmtu與metric ton），未經正式換算規則確認前不計算差異。",
-      "latestWorldBankValue": 97.7,
-      "latestFredValue": 100.440909,
+      "latestWorldBankValue": 90.6,
+      "latestFredValue": 93.42381,
       "observations": []
     },
     "crude_oil": {
@@ -11828,25 +11884,25 @@
       "nameZh": "原油",
       "nameEn": "Crude Oil, Brent",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "桶(bbl)",
         "sourceUnit": "($/bbl)"
       },
       "fred": {
         "seriesId": "MCOILBRENTEU",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "桶(bbl)",
         "sourceUnits": "Dollars per Barrel"
       },
-      "overlapCount": 474,
+      "overlapCount": 475,
       "firstOverlapPeriod": "1987-05",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 125,
-      "latestFredValue": 123.93,
-      "latestDifferencePercentVsWorldBank": -0.856,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.698163,
+      "latestWorldBankValue": 95.3,
+      "latestFredValue": 95.66,
+      "latestDifferencePercentVsWorldBank": 0.377754,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.703437,
       "recent12MonthMaxAbsoluteDifferencePercent": 2.583056,
       "observations": [
         {
@@ -15166,6 +15222,13 @@
           "fredValue": 123.93,
           "differenceFredMinusWorldBank": -1.07,
           "differencePercentVsWorldBank": -0.856
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 95.3,
+          "fredValue": 95.66,
+          "differenceFredMinusWorldBank": 0.36,
+          "differencePercentVsWorldBank": 0.377754
         }
       ]
     },
@@ -15174,26 +15237,26 @@
       "nameZh": "天然氣",
       "nameEn": "Natural Gas, US",
       "worldBank": {
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "MMBtu",
         "sourceUnit": "($/mmbtu)"
       },
       "fred": {
         "seriesId": "MHHNGSP",
-        "latestPeriod": "2026-10",
+        "latestPeriod": "2026-11",
         "displayUnit": "MMBtu",
         "sourceUnits": "Dollars per Million BTU"
       },
-      "overlapCount": 358,
+      "overlapCount": 359,
       "firstOverlapPeriod": "1997-01",
-      "latestOverlapPeriod": "2026-10",
+      "latestOverlapPeriod": "2026-11",
       "comparisonAvailable": true,
       "comparisonReason": null,
-      "latestWorldBankValue": 2.96,
-      "latestFredValue": 2.99,
-      "latestDifferencePercentVsWorldBank": 1.013514,
-      "recent12MonthMeanAbsoluteDifferencePercent": 0.394057,
-      "recent12MonthMaxAbsoluteDifferencePercent": 1.846966,
+      "latestWorldBankValue": 2.94,
+      "latestFredValue": 3.03,
+      "latestDifferencePercentVsWorldBank": 3.061224,
+      "recent12MonthMeanAbsoluteDifferencePercent": 0.649159,
+      "recent12MonthMaxAbsoluteDifferencePercent": 3.061224,
       "observations": [
         {
           "period": "1997-01",
@@ -17700,6 +17763,13 @@
           "fredValue": 2.99,
           "differenceFredMinusWorldBank": 0.03,
           "differencePercentVsWorldBank": 1.013514
+        },
+        {
+          "period": "2026-11",
+          "worldBankValue": 2.94,
+          "fredValue": 3.03,
+          "differenceFredMinusWorldBank": 0.09,
+          "differencePercentVsWorldBank": 3.061224
         }
       ]
     }
