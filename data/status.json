@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:47:03Z",
+  "generatedAt": "2027-01-02T08:33:57Z",
   "dataMode": "WORLD_BANK_PRIMARY",
   "worldBank": {
     "status": "SUCCESS",
@@ -14,8 +14,8 @@
   "fred": {
     "status": "SUCCESS",
     "role": "INDEPENDENT_COMPARISON_ONLY",
-    "lastAttemptAt": "2027-01-01T08:56:32Z",
-    "lastSuccessAt": "2027-01-01T08:56:32Z",
+    "lastAttemptAt": "2027-01-02T08:33:57Z",
+    "lastSuccessAt": "2027-01-02T08:33:57Z",
     "latestCommonPeriod": "2026-11",
     "latestAvailablePeriod": "2026-11",
     "latestPeriods": {
